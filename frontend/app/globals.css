@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-airbnb: #ff385c;
+  --color-airbnb-dark: #d50027;
+
+  --border-color-default: #d1d5db;
+  --border-color-hover: #d1d5db;
+}
+
+@layer utilities {
+  .border {
+    border-color: var(--border-color-default);
+  }
+
+  .hover\:border:hover {
+    border-color: var(--border-color-hover);
+  }
+
+  .focus\:border:focus {
+    border-color: var(--border-color-hover);
+  }
+}
